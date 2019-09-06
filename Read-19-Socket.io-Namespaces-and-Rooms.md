@@ -9,6 +9,6 @@ Rooms are like sublets of namespaces.Within each namespace, you can also define 
 
 Join, as the name implies lets us subscribe to a channel, leave does the opposite.
 
-##vsocket.io-redis and socket.io-emitter
+## socket.io-redis and socket.io-emitter
 
 These help us send messages from anywhere outside the channel.
