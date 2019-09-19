@@ -1,4 +1,4 @@
-What is State?
+## What is State?
 
 It can be anything literally. But we can think of it as the way things are. When it changes in the component, the UI changes as well.
 
