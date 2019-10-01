@@ -1,7 +1,7 @@
 # What is the Insert Sort algorithm?
 ### This is the starter pseudo-code that is written in Java.
  
-` InsertionSort(int[] arr)
+`InsertionSort(int[] arr)
   
     FOR i = 1 to arr.length
     
@@ -13,9 +13,9 @@
         j <-- j - 1
         
       arr[j + 1] <-- temp`
+
 #### Here is the code that I converted into Javascript.
-`
-function insertSort (array) {
+`function insertSort (array) {
   for(let i = 1; i < array.length; i++) {
 
     let j = i - 1;
